@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Top 20 Filmes - A Locadora Pessoal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="header">
+        <div class="logo">
+            <h1>A Locadora do Top 20</h1>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Saiba Mais</a></li>
+                <li><a href="#contact">Contato</a></li>
+                <li><a href="#share">Compartilhar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="main-container">
+
+        <aside id="sidebar">
+            <h2>Lista de Filmes</h2>
+            <nav class="movie-list-nav">
+                <ol>
+                    <li><a href="#filme1">1. Zootopia</a></li>
+                    <li><a href="#filme2">2. Os Incríveis</a></li>
+                    <li><a href="#filme3">3. A Origem</a></li>
+                    <li><a href="#filme4">4. Clube da Luta</a></li>
+                    <li><a href="#filme5">5. O Senhor dos Anéis: O Retorno do Rei</a></li>
+                    <li><a href="#filme6">6. Pulp Fiction: Tempo de Violência</a></li>
+                    <li><a href="#filme7">7. Forrest Gump: O Contador de Histórias</a></li>
+                    <li><a href="#filme8">8. Matrix</a></li>
+                    <li><a href="#filme9">9. O Cavaleiro das Trevas</a></li>
+                    <li><a href="#filme10">10. Bastardos Inglórios</a></li>
+                    <li><a href="#filme11">11. A Viagem de Chihiro</a></li>
+                    <li><a href="#filme12">12. Cidade de Deus</a></li>
+                    <li><a href="#filme13">13. Gladiador</a></li>
+                    <li><a href="#filme14">14. O Grande Lebowski</a></li>
+                    <li><a href="#filme15">15. Parasita</a></li>
+                    <li><a href="#filme16">16. Interestelar</a></li>
+                    <li><a href="#filme17">17. O Rei Leão</a></li>
+                    <li><a href="#filme18">18. Django Livre</a></li>
+                    <li><a href="#filme19">19. De Volta para o Futuro</a></li>
+                    <li><a href="#filme20">20. Sonic</a></li>
+                </ol>
+            </nav>
+        </aside>
+
+        <main id="main-content">
+
+            <h2>O Meu Ranking Pessoal: A Locadora de Filmes Favoritos</h2>
+            <p>Role para ver os 20 filmes e clique nas opções "Emprestar" ou "Vender" para simular a transação.</p>
+
+            <section class="movie-ranking" id="filme1">
+                <div class="ranking-header">
+                    <h3>#1: Zootopia (2016)</h3>
+                    <span class="rank-number">1º Lugar</span>
+                </div>
+                <p>Uma divertida aventura em uma cidade de animais, com uma mensagem poderosa sobre diversidade e trabalho em equipe.</p>
+                <img src="Zootopia.jpg" alt="Poster de Zootopia" class="movie-poster">
+
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme1', 'Emprestar')">
+                        Emprestar (R$ 5,00)
+                    </button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme1', 'Vender')">
+                        Vender (R$ 30,00)
+                    </button>
+                    <p class="status-locacao" id="status-filme1">Disponível para locação.</p>
+                </div>
+            </section>
+
+            <section class="movie-ranking" id="filme2">
+                <div class="ranking-header">
+                    <h3>#2: Os Incríveis (2004)</h3>
+                    <span class="rank-number">2º Lugar</span>
+                </div>
+                <p>Uma família de super-heróis tenta viver uma vida normal enquanto enfrenta novos perigos e desafios.</p>
+                <img src="Os incriveis.jpg" alt="Poster de Os Incríveis" class="movie-poster">
+
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme2', 'Emprestar')">
+                        Emprestar (R$ 5,00)
+                    </button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme2', 'Vender')">
+                        Vender (R$ 30,00)
+                    </button>
+                    <p class="status-locacao" id="status-filme2">Disponível para locação.</p>
+                </div>
+            </section>
+
+            <!-- ... Filmes 3 a 19 omitidos para brevidade, mas seguem o mesmo formato ... -->
+
+            <section class="movie-ranking" id="filme20">
+                <div class="ranking-header">
+                    <h3>#20: Sonic (2020)</h3>
+                    <span class="rank-number">20º Lugar</span>
+                </div>
+                <p>O ouriço azul mais rápido do mundo enfrenta o vilão Dr. Robotnik em uma divertida aventura cheia de ação.</p>
+                <img src="Sonic.jpg" alt="Poster de Sonic" class="movie-poster">
+
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme20', 'Emprestar')">
+                        Emprestar (R$ 5,00)
+                    </button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme20', 'Vender')">
+                        Vender (R$ 30,00)
+                    </button>
+                    <p class="status-locacao" id="status-filme20">Disponível para locação.</p>
+                </div>
+            </section>
+
+            <footer class="site-footer">
+                <p>&copy; 2025 Ranking Pessoal de Filmes. Todos os direitos reservados.</p>
+            </footer>
+
+            <script src="locadora.js"></script>
+        </main>
+    </div>
+
+</body>
+</html>

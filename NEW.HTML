@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Top 20 Filmes - A Locadora Pessoal</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 0; display: flex; flex-direction: column; }
+#main-container { display: flex; }
+#sidebar { width: 250px; background: #222; color: white; padding: 20px; height: 100vh; position: fixed; overflow-y: auto; }
+#sidebar a { color: #fff; text-decoration: none; }
+#sidebar a:hover { color: #ff9800; }
+#main-content { margin-left: 270px; padding: 20px; }
+.movie-ranking { display: none; animation: fadeIn 0.5s ease-in-out; }
+.movie-ranking.active { display: block; }
+@keyframes fadeIn { from {opacity:0; transform:translateY(10px);} to {opacity:1; transform:translateY(0);} }
+.movie-poster { width: 250px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); margin: 10px 0; }
+.action-btn { margin: 5px; padding: 10px 15px; border: none; border-radius: 8px; cursor: pointer; }
+.emprestar-btn { background-color: #4CAF50; color: white; }
+.vender-btn { background-color: #2196F3; color: white; }
+</style>
+</head>
+<body>
+
+<header id="header">
+<div class="logo"><h1>A Locadora do Top 20</h1></div>
+</header>
+
+<div id="main-container">
+<aside id="sidebar">
+<h2>Lista de Filmes</h2>
+<ol>
+<li><a href="#filme1" onclick="mostrarFilme('filme1')">1. Zootopia</a></li>
+<li><a href="#filme2" onclick="mostrarFilme('filme2')">2. Os Incríveis</a></li>
+<li><a href="#filme3" onclick="mostrarFilme('filme3')">3. A Origem</a></li>
+<li><a href="#filme4" onclick="mostrarFilme('filme4')">4. Clube da Luta</a></li>
+<li><a href="#filme5" onclick="mostrarFilme('filme5')">5. O Senhor dos Anéis: O Retorno do Rei</a></li>
+<li><a href="#filme6" onclick="mostrarFilme('filme6')">6. Pulp Fiction</a></li>
+<li><a href="#filme7" onclick="mostrarFilme('filme7')">7. Forrest Gump</a></li>
+<li><a href="#filme8" onclick="mostrarFilme('filme8')">8. Matrix</a></li>
+<li><a href="#filme9" onclick="mostrarFilme('filme9')">9. O Cavaleiro das Trevas</a></li>
+<li><a href="#filme10" onclick="mostrarFilme('filme10')">10. Bastardos Inglórios</a></li>
+<li><a href="#filme11" onclick="mostrarFilme('filme11')">11. A Viagem de Chihiro</a></li>
+<li><a href="#filme12" onclick="mostrarFilme('filme12')">12. Cidade de Deus</a></li>
+<li><a href="#filme13" onclick="mostrarFilme('filme13')">13. Gladiador</a></li>
+<li><a href="#filme14" onclick="mostrarFilme('filme14')">14. O Grande Lebowski</a></li>
+<li><a href="#filme15" onclick="mostrarFilme('filme15')">15. Parasita</a></li>
+<li><a href="#filme16" onclick="mostrarFilme('filme16')">16. Interestelar</a></li>
+<li><a href="#filme17" onclick="mostrarFilme('filme17')">17. O Rei Leão</a></li>
+<li><a href="#filme18" onclick="mostrarFilme('filme18')">18. Django Livre</a></li>
+<li><a href="#filme19" onclick="mostrarFilme('filme19')">19. De Volta para o Futuro</a></li>
+<li><a href="#filme20" onclick="mostrarFilme('filme20')">20. Sonic</a></li>
+</ol>
+</aside>
+
+<main id="main-content">
+<h2>O Meu Ranking Pessoal: A Locadora de Filmes Favoritos</h2>
+<p>Clique em um filme na lista para ver detalhes, pôster e opções de locação.</p>
+
+<!-- Modelo de seção de filme -->
+<section class="movie-ranking active" id="filme1">
+<h3>#1: Zootopia (2016)</h3>
+<p>Uma divertida aventura em uma cidade de animais, com uma mensagem poderosa sobre diversidade e trabalho em equipe.</p>
+<img src="https://m.media-amazon.com/images/I/81E8fS7pLXL._AC_SL1500_.jpg" alt="Poster de Zootopia" class="movie-poster">
+<div>
+<button class="action-btn emprestar-btn">Emprestar (R$ 5,00)</button>
+<button class="action-btn vender-btn">Vender (R$ 30,00)</button>
+</div>
+</section>
+
+<section class="movie-ranking" id="filme2">
+<h3>#2: Os Incríveis (2004)</h3>
+<p>Uma família de super-heróis tenta viver uma vida normal enquanto enfrenta novos perigos e desafios.</p>
+<img src="https://m.media-amazon.com/images/I/71E6L5M6sLL._AC_SL1500_.jpg" alt="Poster de Os Incríveis" class="movie-poster">
+<div>
+<button class="action-btn emprestar-btn">Emprestar (R$ 5,00)</button>
+<button class="action-btn vender-btn">Vender (R$ 30,00)</button>
+</div>
+</section>
+
+<section class="movie-ranking" id="filme3">
+<h3>#3: A Origem (2010)</h3>
+<p>Um ladrão especializado em extrair segredos do subconsciente precisa realizar o impossível: implantar uma ideia na mente de alguém.</p>
+<img src="https://m.media-amazon.com/images/I/51s3+Qztj3L._AC_.jpg" alt="Poster de A Origem" class="movie-poster">
+<div>
+<button class="action-btn emprestar-btn">Emprestar (R$ 5,00)</button>
+<button class="action-btn vender-btn">Vender (R$ 30,00)</button>
+</div>
+</section>
+
+<!-- ... Repita a mesma estrutura para filmes 4 a 19 ... -->
+
+<section class="movie-ranking" id="filme20">
+<h3>#20: Sonic (2020)</h3>
+<p>O ouriço azul mais rápido do mundo enfrenta o vilão Dr. Robotnik em uma divertida aventura cheia de ação.</p>
+<img src="https://m.media-amazon.com/images/I/71nFhLrU9QL._AC_SL1500_.jpg" alt="Poster de Sonic" class="movie-poster">
+<div>
+<button class="action-btn emprestar-btn">Emprestar (R$ 5,00)</button>
+<button class="action-btn vender-btn">Vender (R$ 30,00)</button>
+</div>
+</section>
+
+<footer>&copy; 2025 Ranking Pessoal de Filmes. Todos os direitos reservados.</footer>
+</main>
+</div>
+
+<script>
+// Mostrar apenas o filme clicado
+function mostrarFilme(id){
+  document.querySelectorAll('.movie-ranking').forEach(f => f.classList.remove('active'));
+  const filme = document.getElementById(id);
+  if(filme){ filme.classList.add('active'); filme.scrollIntoView({behavior:'smooth', block:'start'}); }
+}
+</script>
+
+</body>
+</html>
